@@ -1,0 +1,26 @@
+@model IEnumerable<TP5.Models.PanierParUser>
+
+@{
+    ViewData["Title"] = "Mon Panier";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Mon Panier</h1>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Produit ID</th>
+            <th>User ID</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.ProduitId</td>
+                <td>@item.UserID</td>
+            </tr>
+        }
+    </tbody>
+</table>
